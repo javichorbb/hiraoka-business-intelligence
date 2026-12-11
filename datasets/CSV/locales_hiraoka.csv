@@ -1,0 +1,7 @@
+﻿IdTienda,NombreTienda,Distrito,TipoUbicacion
+T01, Centro de Lima ,Centro,Tienda fisica
+T02,Miraflores,Miraflores,Tienda fisica
+T03,San Miguel,San Miguel,Tienda fisica
+T04,Independencia,Independencia,Tienda fisica
+T05,San Juan de Lurigancho,San Juan de Lurigancho,Tienda fisica
+T99,Online,Lima,Online

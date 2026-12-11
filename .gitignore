@@ -1,0 +1,17 @@
+# Archivos comprimidos redundantes (el contenido ya está organizado en datasets/, scripts/ y docs/)
+*.zip
+
+# Salida temporal al regenerar datasets
+datasets/CSV_regenerados/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

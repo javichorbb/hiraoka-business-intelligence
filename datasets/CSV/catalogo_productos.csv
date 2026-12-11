@@ -1,0 +1,301 @@
+﻿IdProducto,NombreProducto,Categoria,Subcategoria,IdMarca
+P001,TV Smart 32 HD,Audio y Video,Televisores,M01
+P002,TV Smart 40 FHD,Audio y Video,Televisores,M01
+P003,TV Smart 43 FHD,Audio y Video,Televisores,M01
+P004,TV Smart 50 UHD 4K,Audio y Video,Televisores,M01
+P005,TV Smart 55 UHD 4K,Audio y Video,Televisores,M01
+P006,TV Smart 65 UHD 4K,Audio y Video,Televisores,M01
+P007,TV LED 32 HD,Audio y Video,Televisores,M02
+P008,TV Smart 43 FHD,Audio y Video,Televisores,M02
+P009,TV Crystal UHD 50 4K,Audio y Video,Televisores,M02
+P010,TV Crystal UHD 55 4K,Audio y Video,Televisores,M02
+P011,TV QLED 55 4K,Audio y Video,Televisores,M02
+P012,TV QLED 65 4K,Audio y Video,Televisores,M02
+P013,TV Neo QLED 65 8K,Audio y Video,Televisores,M02
+P014,TV LED 32 HD,Audio y Video,Televisores,M03
+P015,TV Smart 43 FHD,Audio y Video,Televisores,M03
+P016,TV UHD 50 4K ThinQ AI,Audio y Video,Televisores,M03
+P017,TV UHD 55 4K ThinQ AI,Audio y Video,Televisores,M03
+P018,TV NanoCell 55 4K,Audio y Video,Televisores,M03
+P019,TV OLED 55 4K,Audio y Video,Televisores,M03
+P020,TV OLED 65 4K,Audio y Video,Televisores,M03
+P021,TV Smart 43 FHD,Audio y Video,Televisores,M04
+P022,TV Smart 50 4K,Audio y Video,Televisores,M04
+P023,TV LED 55 4K HDR,Audio y Video,Televisores,M04
+P024,TV OLED 65 4K Bravia,Audio y Video,Televisores,M04
+P025,TV Smart 32 HD,Audio y Video,Televisores,M11
+P026,TV Smart 43 FHD,Audio y Video,Televisores,M11
+P027,TV Smart 50 4K,Audio y Video,Televisores,M11
+P028,TV Smart 55 4K,Audio y Video,Televisores,M29
+P029,TV Smart 65 4K,Audio y Video,Televisores,M29
+P030,TV Smart 43 FHD,Audio y Video,Televisores,M30
+P031,TV Smart 50 4K,Audio y Video,Televisores,M30
+P032,TV Smart 32 HD,Audio y Video,Televisores,M31
+P033,TV Smart 43 FHD,Audio y Video,Televisores,M31
+P034,Laptop Celeron 4GB 128GB,Tecnologia,Laptops,M05
+P035,Laptop Core i3 8GB 256GB,Tecnologia,Laptops,M05
+P036,Laptop Core i5 8GB 512GB,Tecnologia,Laptops,M05
+P037,Laptop Core i7 16GB 512GB,Tecnologia,Laptops,M05
+P038,Laptop Ryzen 5 8GB 512GB,Tecnologia,Laptops,M05
+P039,Laptop Ryzen 7 16GB 1TB,Tecnologia,Laptops,M05
+P040,Laptop Gamer Core i5 RTX 3050,Tecnologia,Laptops,M05
+P041,Laptop Gamer Core i7 RTX 4060,Tecnologia,Laptops,M05
+P042,Laptop Celeron 4GB 128GB,Tecnologia,Laptops,M06
+P043,Laptop Core i3 8GB 256GB,Tecnologia,Laptops,M06
+P044,Laptop Core i5 8GB 512GB,Tecnologia,Laptops,M06
+P045,Laptop Core i7 16GB 1TB,Tecnologia,Laptops,M06
+P046,Laptop Ryzen 5 8GB 512GB,Tecnologia,Laptops,M06
+P047,Laptop Victus Gamer RTX 3050,Tecnologia,Laptops,M06
+P048,Laptop Omen Gamer RTX 4070,Tecnologia,Laptops,M06
+P049,Laptop Core i3 8GB 256GB,Tecnologia,Laptops,M18
+P050,Laptop Core i5 8GB 512GB,Tecnologia,Laptops,M18
+P051,Laptop ROG Gamer RTX 4060,Tecnologia,Laptops,M18
+P052,Laptop TUF Gamer RTX 3050,Tecnologia,Laptops,M18
+P053,Laptop Core i5 8GB 512GB,Tecnologia,Laptops,M19
+P054,Laptop Nitro Gamer RTX 3050,Tecnologia,Laptops,M19
+P055,Laptop Predator Gamer RTX 4070,Tecnologia,Laptops,M19
+P056,Laptop Inspiron Core i5 8GB,Tecnologia,Laptops,M20
+P057,Laptop Inspiron Core i7 16GB,Tecnologia,Laptops,M20
+P058,Laptop Alienware RTX 4080,Tecnologia,Laptops,M20
+P059,MacBook Air M1 8GB 256GB,Tecnologia,Laptops,M08
+P060,MacBook Air M2 8GB 256GB,Tecnologia,Laptops,M08
+P061,MacBook Pro M2 13 8GB 512GB,Tecnologia,Laptops,M08
+P062,MacBook Pro M3 14 16GB 512GB,Tecnologia,Laptops,M08
+P063,Smartphone Galaxy A04 64GB,Tecnologia,Celulares,M02
+P064,Smartphone Galaxy A14 128GB,Tecnologia,Celulares,M02
+P065,Smartphone Galaxy A34 128GB,Tecnologia,Celulares,M02
+P066,Smartphone Galaxy A54 256GB,Tecnologia,Celulares,M02
+P067,Smartphone Galaxy S23 FE 256GB,Tecnologia,Celulares,M02
+P068,Smartphone Galaxy S23 256GB,Tecnologia,Celulares,M02
+P069,Smartphone Galaxy S23 Ultra 512GB,Tecnologia,Celulares,M02
+P070,Smartphone Redmi A2 32GB,Tecnologia,Celulares,M07
+P071,Smartphone Redmi 12C 128GB,Tecnologia,Celulares,M07
+P072,Smartphone Redmi Note 12 128GB,Tecnologia,Celulares,M07
+P073,Smartphone Redmi Note 12 Pro 256GB,Tecnologia,Celulares,M07
+P074,Smartphone Poco X5 256GB,Tecnologia,Celulares,M07
+P075,Smartphone Poco F5 Pro 512GB,Tecnologia,Celulares,M07
+P076,Smartphone Xiaomi 13T 256GB,Tecnologia,Celulares,M07
+P077,iPhone 11 64GB,Tecnologia,Celulares,M08
+P078,iPhone 12 128GB,Tecnologia,Celulares,M08
+P079,iPhone 13 128GB,Tecnologia,Celulares,M08
+P080,iPhone 14 128GB,Tecnologia,Celulares,M08
+P081,iPhone 14 Pro 256GB,Tecnologia,Celulares,M08
+P082,iPhone 15 128GB,Tecnologia,Celulares,M08
+P083,iPhone 15 Pro Max 256GB,Tecnologia,Celulares,M08
+P084,Smartphone Moto E13 64GB,Tecnologia,Celulares,M22
+P085,Smartphone Moto G14 128GB,Tecnologia,Celulares,M22
+P086,Smartphone Moto G54 256GB,Tecnologia,Celulares,M22
+P087,Smartphone Moto Edge 40 256GB,Tecnologia,Celulares,M22
+P088,Smartphone Nova 11i 128GB,Tecnologia,Celulares,M21
+P089,Smartphone P60 Pro 256GB,Tecnologia,Celulares,M21
+P090,Tablet Galaxy Tab A7 Lite,Tecnologia,Tablets,M02
+P091,Tablet Galaxy Tab A8 64GB,Tecnologia,Tablets,M02
+P092,Tablet Galaxy Tab S9 FE,Tecnologia,Tablets,M02
+P093,Tablet Lenovo Tab M9 32GB,Tecnologia,Tablets,M05
+P094,Tablet Lenovo Tab M10 64GB,Tecnologia,Tablets,M05
+P095,Tablet Lenovo P11 Pro,Tecnologia,Tablets,M05
+P096,iPad 9na Gen 64GB,Tecnologia,Tablets,M08
+P097,iPad 10ma Gen 64GB,Tecnologia,Tablets,M08
+P098,iPad Air 5ta Gen 64GB,Tecnologia,Tablets,M08
+P099,iPad Pro 11 M2 128GB,Tecnologia,Tablets,M08
+P100,Monitor 20 HD+,Tecnologia,Monitores,M01
+P101,Monitor 24 FHD,Tecnologia,Monitores,M01
+P102,Monitor 22 FHD,Tecnologia,Monitores,M02
+P103,Monitor 24 FHD IPS,Tecnologia,Monitores,M02
+P104,Monitor Curvo 27 FHD,Tecnologia,Monitores,M02
+P105,Monitor Gamer 24 144Hz,Tecnologia,Monitores,M02
+P106,Monitor 22 FHD,Tecnologia,Monitores,M03
+P107,Monitor 24 FHD IPS,Tecnologia,Monitores,M03
+P108,Monitor Gamer 27 165Hz,Tecnologia,Monitores,M03
+P109,Monitor 24 FHD IPS,Tecnologia,Monitores,M05
+P110,Monitor 27 FHD IPS,Tecnologia,Monitores,M05
+P111,Monitor 22 FHD,Tecnologia,Monitores,M06
+P112,Monitor 24 FHD IPS,Tecnologia,Monitores,M06
+P113,Monitor Gamer 24 165Hz,Tecnologia,Monitores,M31
+P114,Impresora Multifuncional Ecotank L3210,Tecnologia,Impresoras,M26
+P115,Impresora Multifuncional Ecotank L3250 WiFi,Tecnologia,Impresoras,M26
+P116,Impresora Multifuncional Ecotank L4260,Tecnologia,Impresoras,M26
+P117,Impresora Multifuncional Ecotank L5290,Tecnologia,Impresoras,M26
+P118,Impresora Multifuncional Pixma G2160,Tecnologia,Impresoras,M27
+P119,Impresora Multifuncional Pixma G3160 WiFi,Tecnologia,Impresoras,M27
+P120,Impresora Multifuncional Smart Tank 515,Tecnologia,Impresoras,M06
+P121,Impresora Multifuncional Smart Tank 580,Tecnologia,Impresoras,M06
+P122,Impresora Laser DCP-T420W,Tecnologia,Impresoras,M28
+P123,Consola PS5 Standard Edition,Tecnologia,Videojuegos,M24
+P124,Consola PS5 Digital Edition,Tecnologia,Videojuegos,M24
+P125,Control DualSense PS5 Blanco,Tecnologia,Videojuegos,M24
+P126,Consola Nintendo Switch Neon,Tecnologia,Videojuegos,M23
+P127,Consola Nintendo Switch OLED,Tecnologia,Videojuegos,M23
+P128,Consola Xbox Series S 512GB,Tecnologia,Videojuegos,M25
+P129,Consola Xbox Series X 1TB,Tecnologia,Videojuegos,M25
+P130,Smartwatch Galaxy Watch 4,Tecnologia,Wearables,M02
+P131,Smartwatch Galaxy Watch 6,Tecnologia,Wearables,M02
+P132,Smart Band 8,Tecnologia,Wearables,M07
+P133,Smartwatch Redmi Watch 3,Tecnologia,Wearables,M07
+P134,Apple Watch SE,Tecnologia,Wearables,M08
+P135,Apple Watch Series 9,Tecnologia,Wearables,M08
+P136,Audifonos In Ear Bluetooth,Audio y Video,Audio,M01
+P137,Audifonos Over Ear Bluetooth,Audio y Video,Audio,M01
+P138,Parlante Portatil Bluetooth,Audio y Video,Audio,M01
+P139,Torre de Sonido 100W,Audio y Video,Audio,M01
+P140,Audifonos Galaxy Buds 2,Audio y Video,Audio,M02
+P141,Soundbar 300W Bluetooth,Audio y Video,Audio,M02
+P142,Torre de Sonido 500W,Audio y Video,Audio,M02
+P143,Audifonos Inalambricos Tone Free,Audio y Video,Audio,M03
+P144,Soundbar 400W Bluetooth,Audio y Video,Audio,M03
+P145,Minicomponente 1000W,Audio y Video,Audio,M03
+P146,Audifonos WH-1000XM4,Audio y Video,Audio,M04
+P147,Audifonos WF-1000XM5,Audio y Video,Audio,M04
+P148,Parlante Portatil Extra Bass,Audio y Video,Audio,M04
+P149,Minicomponente 2000W,Audio y Video,Audio,M11
+P150,Parlante Portatil Go 3,Audio y Video,Audio,M32
+P151,Parlante Portatil Flip 6,Audio y Video,Audio,M32
+P152,Audifonos Inalambricos QuietComfort,Audio y Video,Audio,M33
+P153,Audifonos Inalambricos Crusher,Audio y Video,Audio,M34
+P154,Refrigeradora Frigobar 46L,Electrodomesticos,Refrigeracion,M01
+P155,Refrigeradora Frigobar 90L,Electrodomesticos,Refrigeracion,M01
+P156,Refrigeradora Defrost 170L,Electrodomesticos,Refrigeracion,M01
+P157,Refrigeradora No Frost 250L,Electrodomesticos,Refrigeracion,M01
+P158,Refrigeradora No Frost 300L,Electrodomesticos,Refrigeracion,M01
+P159,Refrigeradora No Frost 290L Inverter,Electrodomesticos,Refrigeracion,M02
+P160,Refrigeradora No Frost 320L Inverter,Electrodomesticos,Refrigeracion,M02
+P161,Refrigeradora No Frost 400L Inverter,Electrodomesticos,Refrigeracion,M02
+P162,Refrigeradora Side by Side 600L,Electrodomesticos,Refrigeracion,M02
+P163,Refrigeradora French Door 550L,Electrodomesticos,Refrigeracion,M02
+P164,Refrigeradora No Frost 254L Inverter,Electrodomesticos,Refrigeracion,M03
+P165,Refrigeradora No Frost 312L Inverter,Electrodomesticos,Refrigeracion,M03
+P166,Refrigeradora No Frost 395L Inverter,Electrodomesticos,Refrigeracion,M03
+P167,Refrigeradora Side by Side 611L,Electrodomesticos,Refrigeracion,M03
+P168,Refrigeradora French Door 600L,Electrodomesticos,Refrigeracion,M03
+P169,Refrigeradora No Frost 250L,Electrodomesticos,Refrigeracion,M17
+P170,Refrigeradora No Frost 320L,Electrodomesticos,Refrigeracion,M17
+P171,Refrigeradora No Frost 400L,Electrodomesticos,Refrigeracion,M17
+P172,Refrigeradora No Frost 250L,Electrodomesticos,Refrigeracion,M10
+P173,Refrigeradora No Frost 350L,Electrodomesticos,Refrigeracion,M10
+P174,Refrigeradora Side by Side 500L,Electrodomesticos,Refrigeracion,M10
+P175,Refrigeradora No Frost 300L,Electrodomesticos,Refrigeracion,M09
+P176,Refrigeradora No Frost 400L,Electrodomesticos,Refrigeracion,M09
+P177,Refrigeradora No Frost 250L,Electrodomesticos,Refrigeracion,M15
+P178,Refrigeradora No Frost 350L,Electrodomesticos,Refrigeracion,M15
+P179,Refrigeradora No Frost 300L,Electrodomesticos,Refrigeracion,M16
+P180,Refrigeradora No Frost 400L,Electrodomesticos,Refrigeracion,M16
+P181,Lavadora Semiautomatica 10kg,Electrodomesticos,Lavado,M01
+P182,Lavadora Carga Superior 13kg,Electrodomesticos,Lavado,M01
+P183,Lavadora Carga Superior 17kg,Electrodomesticos,Lavado,M01
+P184,Lavadora Carga Superior 13kg Inverter,Electrodomesticos,Lavado,M02
+P185,Lavadora Carga Superior 17kg Inverter,Electrodomesticos,Lavado,M02
+P186,Lavadora Carga Superior 19kg Inverter,Electrodomesticos,Lavado,M02
+P187,Lavaseca Carga Frontal 10.5kg/6kg,Electrodomesticos,Lavado,M02
+P188,Lavaseca Carga Frontal 12kg/8kg,Electrodomesticos,Lavado,M02
+P189,Lavadora Carga Superior 13kg Inverter,Electrodomesticos,Lavado,M03
+P190,Lavadora Carga Superior 16kg Inverter,Electrodomesticos,Lavado,M03
+P191,Lavadora Carga Superior 19kg Inverter,Electrodomesticos,Lavado,M03
+P192,Lavadora Carga Frontal 15kg Inverter,Electrodomesticos,Lavado,M03
+P193,Lavaseca Carga Frontal 12kg/7kg,Electrodomesticos,Lavado,M03
+P194,Lavadora Carga Superior 14kg,Electrodomesticos,Lavado,M10
+P195,Lavadora Carga Superior 17kg,Electrodomesticos,Lavado,M10
+P196,Lavadora Carga Frontal 10kg,Electrodomesticos,Lavado,M09
+P197,Lavaseca Carga Frontal 10kg/6kg,Electrodomesticos,Lavado,M09
+P198,Lavadora Carga Superior 15kg,Electrodomesticos,Lavado,M16
+P199,Lavadora Carga Superior 18kg,Electrodomesticos,Lavado,M16
+P200,Lavadora Carga Superior 16kg,Electrodomesticos,Lavado,M15
+P201,Cocina de Pie a Gas 4 Hornillas,Electrodomesticos,Cocina,M01
+P202,Cocina de Pie a Gas 5 Hornillas,Electrodomesticos,Cocina,M01
+P203,Cocina Empotrable a Gas 4 Hornillas,Electrodomesticos,Cocina,M01
+P204,Cocina de Pie a Gas 4 Hornillas,Electrodomesticos,Cocina,M17
+P205,Cocina de Pie a Gas 5 Hornillas,Electrodomesticos,Cocina,M17
+P206,Cocina Empotrable a Gas 5 Hornillas,Electrodomesticos,Cocina,M17
+P207,Cocina de Pie a Gas 4 Hornillas,Electrodomesticos,Cocina,M09
+P208,Cocina de Pie a Gas 5 Hornillas,Electrodomesticos,Cocina,M09
+P209,Cocina Empotrable Induccion 4 Hornillas,Electrodomesticos,Cocina,M09
+P210,Cocina de Pie a Gas 4 Hornillas,Electrodomesticos,Cocina,M10
+P211,Cocina de Pie a Gas 5 Hornillas,Electrodomesticos,Cocina,M10
+P212,Cocina de Pie a Gas 4 Hornillas,Electrodomesticos,Cocina,M15
+P213,Cocina de Pie a Gas 5 Hornillas,Electrodomesticos,Cocina,M15
+P214,Microondas 20L Blanco,Electrodomesticos,Cocina,M01
+P215,Microondas 20L Espejado,Electrodomesticos,Cocina,M01
+P216,Microondas 30L Digital,Electrodomesticos,Cocina,M01
+P217,Microondas 23L Espejado,Electrodomesticos,Cocina,M02
+P218,Microondas 30L Grill,Electrodomesticos,Cocina,M02
+P219,Microondas 20L Blanco,Electrodomesticos,Cocina,M03
+P220,Microondas 30L Smart Inverter,Electrodomesticos,Cocina,M03
+P221,Microondas 42L Smart Inverter,Electrodomesticos,Cocina,M03
+P222,Campana Extractora 60cm,Electrodomesticos,Cocina,M01
+P223,Campana Extractora 90cm,Electrodomesticos,Cocina,M01
+P224,Campana Extractora 60cm,Electrodomesticos,Cocina,M17
+P225,Campana Extractora 90cm,Electrodomesticos,Cocina,M09
+P226,Licuadora 1.5L Vaso Plástico,Electrodomesticos,Electro Menor,M01
+P227,Licuadora 1.5L Vaso Vidrio,Electrodomesticos,Electro Menor,M01
+P228,Olla Arrocera 1.8L,Electrodomesticos,Electro Menor,M01
+P229,Hervidor Electrico 1.7L Inox,Electrodomesticos,Electro Menor,M01
+P230,Freidora de Aire 4L,Electrodomesticos,Electro Menor,M01
+P231,Plancha a Vapor,Electrodomesticos,Electro Menor,M01
+P232,Licuadora Clásica Vaso Vidrio,Electrodomesticos,Electro Menor,M13
+P233,Licuadora Reversible Vaso Vidrio,Electrodomesticos,Electro Menor,M13
+P234,Olla Arrocera Multiusos 1.8L,Electrodomesticos,Electro Menor,M13
+P235,Freidora de Aire 5.5L,Electrodomesticos,Electro Menor,M13
+P236,Plancha a Vapor Suela Cerámica,Electrodomesticos,Electro Menor,M13
+P237,Licuadora 1.5L Vaso Vidrio,Electrodomesticos,Electro Menor,M12
+P238,Freidora de Aire 4.1L Essential,Electrodomesticos,Electro Menor,M12
+P239,Cafetera Goteo 12 Tazas,Electrodomesticos,Electro Menor,M12
+P240,Plancha a Vapor,Electrodomesticos,Electro Menor,M12
+P241,Licuadora 1.5L 10 Velocidades,Electrodomesticos,Electro Menor,M14
+P242,Olla Arrocera 1.8L Tapa Vidrio,Electrodomesticos,Electro Menor,M14
+P243,Hervidor Electrico 1.7L Plástico,Electrodomesticos,Electro Menor,M14
+P244,Plancha Seca,Electrodomesticos,Electro Menor,M14
+P245,Licuadora 1.5L Vaso Vidrio,Electrodomesticos,Electro Menor,M40
+P246,Hervidor Electrico 1.7L Inox,Electrodomesticos,Electro Menor,M40
+P247,Ventilador de Pedestal 16,Electrodomesticos,Climatizacion,M40
+P248,Estufa Halógena 1200W,Electrodomesticos,Climatizacion,M40
+P249,Ventilador de Pedestal 18,Electrodomesticos,Climatizacion,M01
+P250,Ventilador de Torre,Electrodomesticos,Climatizacion,M01
+P251,Aire Acondicionado Portatil 9000 BTU,Electrodomesticos,Climatizacion,M01
+P252,Aire Acondicionado Split 12000 BTU,Electrodomesticos,Climatizacion,M01
+P253,Aire Acondicionado Portatil 10000 BTU,Electrodomesticos,Climatizacion,M10
+P254,Aire Acondicionado Split 12000 BTU,Electrodomesticos,Climatizacion,M02
+P255,Aire Acondicionado Split 12000 BTU,Electrodomesticos,Climatizacion,M03
+P256,Aspiradora de Arrastre 1600W,Electrodomesticos,Limpieza,M01
+P257,Aspiradora de Tacho 15L,Electrodomesticos,Limpieza,M01
+P258,Aspiradora Robot,Electrodomesticos,Limpieza,M01
+P259,Aspiradora de Arrastre 2000W,Electrodomesticos,Limpieza,M10
+P260,Aspiradora Inalambrica Vertical,Electrodomesticos,Limpieza,M10
+P261,Aspiradora de Tacho 18L,Electrodomesticos,Limpieza,M09
+P262,Aspiradora Inalambrica Vertical,Electrodomesticos,Limpieza,M09
+P263,Aspiradora Robot Inteligente,Electrodomesticos,Limpieza,M07
+P264,Congeladora Horizontal 100L,Electrodomesticos,Refrigeracion,M01
+P265,Congeladora Horizontal 200L,Electrodomesticos,Refrigeracion,M01
+P266,Congeladora Horizontal 300L,Electrodomesticos,Refrigeracion,M01
+P267,Congeladora Horizontal 150L,Electrodomesticos,Refrigeracion,M38
+P268,Congeladora Horizontal 250L,Electrodomesticos,Refrigeracion,M38
+P269,Congeladora Horizontal 400L,Electrodomesticos,Refrigeracion,M38
+P270,Congeladora Horizontal 200L,Electrodomesticos,Refrigeracion,M17
+P271,Termo Electrico 50L,Electrodomesticos,Termas,M01
+P272,Termo Electrico 80L,Electrodomesticos,Termas,M01
+P273,Terma a Gas 10L,Electrodomesticos,Termas,M01
+P274,Termo Electrico 50L,Electrodomesticos,Termas,M09
+P275,Termo Electrico 80L,Electrodomesticos,Termas,M09
+P276,Secadora de Ropa Electrica 8kg,Electrodomesticos,Lavado,M01
+P277,Secadora de Ropa Electrica 10kg,Electrodomesticos,Lavado,M09
+P278,Secadora de Ropa a Gas 15kg,Electrodomesticos,Lavado,M16
+P279,Cámara de Seguridad WiFi Interior,Tecnologia,Smart Home,M07
+P280,Cámara de Seguridad WiFi Exterior,Tecnologia,Smart Home,M07
+P281,Foco Inteligente RGB WiFi,Tecnologia,Smart Home,M07
+P282,Enchufe Inteligente WiFi,Tecnologia,Smart Home,M07
+P283,Cámara de Seguridad Tapo C200,Tecnologia,Smart Home,M01
+P284,Mouse Inalámbrico,Tecnologia,Accesorios,M35
+P285,Teclado Inalámbrico,Tecnologia,Accesorios,M35
+P286,Combo Teclado y Mouse Inalámbrico,Tecnologia,Accesorios,M35
+P287,Webcam HD 1080p,Tecnologia,Accesorios,M35
+P288,Memoria MicroSD 64GB,Tecnologia,Accesorios,M37
+P289,Memoria MicroSD 128GB,Tecnologia,Accesorios,M37
+P290,Memoria USB 64GB,Tecnologia,Accesorios,M36
+P291,Memoria USB 128GB,Tecnologia,Accesorios,M36
+P292,Disco Duro Externo 1TB,Tecnologia,Almacenamiento,M36
+P293,Disco Duro Externo 2TB,Tecnologia,Almacenamiento,M36
+P294,Disco de Estado Solido SSD 500GB,Tecnologia,Almacenamiento,M36
+P295,Disco de Estado Solido SSD 1TB,Tecnologia,Almacenamiento,M36
+P296,Cargador Portatil Powerbank 10000mAh,Tecnologia,Accesorios,M07
+P297,Cable USB-C 1 Metro,Tecnologia,Accesorios,M02
+P298,Cargador de Pared 20W,Tecnologia,Accesorios,M08
+P299,Accesorio Apple (referencia simulada),Tecnologia,Accesorios,M08
+P300,Cargador de Pared 25W Inalámbrico,Tecnologia,Accesorios,M02

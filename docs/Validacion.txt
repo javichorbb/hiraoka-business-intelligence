@@ -1,0 +1,21 @@
+catalogo_marcas.csv: 40 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+catalogo_productos.csv: 300 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+locales_hiraoka.csv: 6 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+dim_canales.csv: 2 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+transacciones_ventas.csv: 50,000 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+importaciones_costos.csv: 2,000 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+logistica_inventario.csv: 54,000 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+despachos_pedidos.csv: 20,000 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+marketing_campanas.csv: 1,500 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+encuestas_mercado.csv: 5,000 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+monitoreo_ti.csv: 180 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+rrhh_personal.csv: 180 filas; claves/granularidad únicas; sin nulos; FK de catálogo válidas
+
+Total archivos: 12
+Total filas: 133208
+Hechos: 132860
+Inventario: balance de unidades inicial + recepciones - ventas comprobado; sin stock negativo.
+Marketing: compras atribuidas sin duplicar líneas de venta.
+No se ha ejecutado el PBIX ni validado DAX en Power BI.
+
+Verificaciones adicionales: 36 meses en cada tabla de hechos; descuentos válidos; fechas de entrega y recepción posteriores a las de origen; horas operativas <= horas totales; datos sin error <= registros; capacitación y renuncias <= dotación; encuestas 1–5; compras <= clics; alcance <= público objetivo; cada despacho coincide en unidades, tienda y canal con una venta distinta.
